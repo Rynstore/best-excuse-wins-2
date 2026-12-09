@@ -1,8 +1,8 @@
 # best-excuse-wins
 
 [![make.fun · u-cukimbekk-best-excuse-wins-ff0b70e9](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
-[![rank](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/Rynstore/best-excuse-wins/rank.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
-[![reward](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/Rynstore/best-excuse-wins/reward.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![rank](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/Rynstore/best-excuse-wins-2/rank.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
+[![reward](https://make.fun/badge/u-cukimbekk-best-excuse-wins-ff0b70e9/Rynstore/best-excuse-wins-2/reward.svg)](https://make.fun/bounty/u-cukimbekk-best-excuse-wins-ff0b70e9?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-best-excuse-wins-ff0b70e9)
 
 One short line (138 characters): the funniest excuse for missing a deadline, in a single sentence, written by a program to `/output/entry.txt`.
 
